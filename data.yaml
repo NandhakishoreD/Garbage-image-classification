@@ -1,0 +1,6 @@
+train: C:\Users\DELL\OneDrive\Desktop\yolo_folder\train
+val: C:\Users\DELL\OneDrive\Desktop\yolo_folder\valid
+
+
+nc: 7
+names: ['Cardboard', 'E-Waste', 'Glass', 'Medical', 'Metal', 'Paper', 'Plastic']
